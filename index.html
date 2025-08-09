@@ -1,0 +1,218 @@
+<!--
+Single-file portfolio for: Yashav Kohli
+This file includes a fully configured EmailJS client-side integration (placeholders are provided).
+
+How to use:
+  1. Sign up at https://www.emailjs.com and follow the steps to add an Email Service and create an Email Template.
+  2. In EmailJS dashboard:
+     - Email Services -> create/connect your email provider -> note the SERVICE ID (e.g. "gmail").
+     - Email Templates -> create a template and set placeholders such as {{from_name}}, {{from_email}}, {{message}} -> note the TEMPLATE ID.
+     - Account -> API Keys (or Account -> General) -> copy your Public Key (this is your EMAILJS_PUBLIC_KEY).
+  3. Replace the three placeholders below (EMAILJS_PUBLIC_KEY, EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID) with the values from your EmailJS account.
+  4. Host this file on GitHub Pages / Netlify.
+
+Security note: The EmailJS Public Key is intended to be used client-side. It's safe for the front-end but treat Service/Template IDs carefully. See EmailJS docs for details.
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Yashav Kohli — Portfolio</title>
+  <meta name="description" content="Portfolio of Yashav Kohli — Aspiring Data Analyst | Big Data & Business Analytics">
+  <style>
+    :root{--accent:#1f618d;--muted:#6b7280;--bg:#f7fbff;--card:#ffffff;--radius:12px;--maxw:1000px;--glass: rgba(255,255,255,0.6);--shadow: 0 8px 24px rgba(31,97,141,0.08);}*{box-sizing:border-box}body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:linear-gradient(180deg,#f3f9ff 0%,var(--bg) 40%); color:#0f172a}.container{max-width:var(--maxw); margin:36px auto; padding:28px}header{display:flex;gap:18px;align-items:center}.avatar{width:96px;height:96px;border-radius:18px;background:linear-gradient(135deg,var(--accent),#54a0ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:32px;box-shadow:var(--shadow)}h1{margin:0;font-size:28px}p.lead{margin:6px 0;color:var(--muted)}.top-links{margin-left:auto;display:flex;gap:10px}.btn{display:inline-block;padding:8px 12px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}main{display:grid;grid-template-columns:1fr 360px;gap:24px;margin-top:24px}@media (max-width:900px){main{grid-template-columns:1fr} .top-links{display:none}}.card{background:var(--card);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);}section h2{margin:0 0 10px 0;color:var(--accent);font-size:16px}.skills{display:flex;flex-wrap:wrap;gap:8px}.chip{background:var(--bg);padding:6px 10px;border-radius:999px;color:#0f172a;font-weight:600;font-size:13px}.projects{display:grid;gap:12px}.project{border-radius:10px;padding:12px;background:linear-gradient(180deg,#fff,#fbfdff);border:1px solid rgba(31,97,141,0.06)}.project h3{margin:0;font-size:15px}.meta{color:var(--muted);font-size:13px;margin-top:6px}.impact{margin-top:8px;font-weight:600;color:#0f172a}aside .small{font-size:13px;color:var(--muted)}.contact-form label{display:block;margin-top:10px;font-weight:600}.contact-form input,.contact-form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef9;margin-top:6px}.contact-form textarea{min-height:120px;resize:vertical}footer{margin-top:22px;text-align:center;color:var(--muted);font-size:13px}.socials{display:flex;gap:8px;margin-top:10px}.socials a{color:var(--accent);text-decoration:none;font-weight:700}.resume-btn{background:transparent;border:1px solid var(--accent);color:var(--accent);padding:8px 12px;border-radius:10px;text-decoration:none;font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">YK</div>
+      <div>
+        <h1>Yashav Kohli</h1>
+        <p class="lead">Aspiring Data Analyst | Big Data & Business Analytics</p>
+        <div class="top-links">
+          <a class="resume-btn" href="https://drive.google.com/file/d/1fj00MeYf0ktrsUxtyheVsZlqRcibUUH7/view?usp=drive_link" target="_blank">Download Resume</a>
+          <a class="btn" href="mailto:yashavkohli@gmail.com">Email Me</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div>
+        <section class="card">
+          <h2>About Me</h2>
+          <p>A well-organized, creative, and goal-oriented Computer Science Engineering student specializing in <strong>Big Data Analytics</strong> with excellent problem-solving skills and adaptability. Skilled in exploring innovative solutions, developing advanced projects, and leveraging technical expertise in dynamic, collaborative environments.</p>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/yashav-kohli-808992252" target="_blank">LinkedIn</a>
+            <a href="https://github.com/yashav181004" target="_blank">GitHub</a>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:14px">
+          <h2>Skills</h2>
+          <div class="skills">
+            <span class="chip">A/B Testing</span>
+            <span class="chip">Statistical Analysis</span>
+            <span class="chip">Data Cleaning</span>
+            <span class="chip">Data Visualization</span>
+            <span class="chip">Python</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Power BI</span>
+            <span class="chip">DBMS</span>
+            <span class="chip">Problem Solving</span>
+            <span class="chip">Communication</span>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:14px">
+          <h2>Projects</h2>
+          <div class="projects">
+            <div class="project">
+              <h3>End-to-End A/B Testing Analysis Platform</h3>
+              <div class="meta">Jan–Feb 2024 — Python, Statsmodels, SQL, Dash</div>
+              <div class="impact">Built an automated platform for evaluating experiments — power analysis, hypothesis testing & ROI insights. Improved test interpretation time by 60%.</div>
+            </div>
+
+            <div class="project">
+              <h3>Sales Data Visualization — Black Friday Dataset</h3>
+              <div class="meta">Jun–Jul 2023 — Power BI</div>
+              <div class="impact">Created a Power BI dashboard to analyze product trends & customer behavior. Helped stakeholders run data-driven promotions.</div>
+            </div>
+
+            <div class="project">
+              <h3>Smart Office Assistant (Automation Tool)</h3>
+              <div class="meta">Dec 2022–Jan 2023 — Python, GUI</div>
+              <div class="impact">Developed a GUI assistant with real-time APIs and task automation to centralize office workflows.</div>
+            </div>
+
+            <div class="project">
+              <h3>Heart Disease EDA</h3>
+              <div class="meta">Mar–Apr 2024 — Python, Visualization</div>
+              <div class="impact">Performed detailed analysis and visualized risk factors & demographics to surface insights.</div>
+            </div>
+
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:14px">
+          <h2>Education</h2>
+          <p><strong>Chandigarh University</strong> — BE Computer Science (Big Data Analytics) (Aug 2022 – Present) — CGPA: 7.36</p>
+          <p><strong>Bhartiya Vidya Mandir, Kitchlu Nagar</strong> — Intermediate (2021–2022) — 75.8%<br><strong>Bhartiya Vidya Mandir, Kitchlu Nagar</strong> — Matriculation (2019–2020) — 77%</p>
+        </section>
+
+      </div>
+
+      <aside>
+        <div class="card">
+          <h2>Contact</h2>
+          <p class="small">I'm open to internships and entry-level roles in data analytics. Send me a message — I usually reply within 48 hours.</p>
+
+          <form id="contactForm" class="contact-form">
+            <label for="name">Name</label>
+            <input id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button id="sendBtn" type="submit" class="btn" style="margin-top:12px">Send Message</button>
+            <p id="status" style="margin-top:10px;color:var(--muted)"></p>
+          </form>
+
+          <hr style="margin:14px 0;border:none;border-top:1px dashed rgba(15,23,42,0.06)">
+
+          <h3>Quick Links</h3>
+          <p class="small">Email: <a href="mailto:yashavkohli@gmail.com">yashavkohli@gmail.com</a></p>
+          <p class="small">Phone: +91-9478964000</p>
+          <a class="resume-btn" href="https://drive.google.com/file/d/1fj00MeYf0ktrsUxtyheVsZlqRcibUUH7/view?usp=drive_link" target="_blank">Resume</a>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h2>Certifications & Achievements</h2>
+          <ul class="small">
+            <li>Data Science with Python – Aries, IIT Roorkee</li>
+            <li>Machine Learning – Wissenaire, IIT Bhubaneswar</li>
+            <li>Marketing Intern Certificate – Pregad</li>
+            <li>4★ HackerRank — SQL & C++</li>
+            <li>Oracle Certified</li>
+            <li>Data Analysis & Visualization with Power BI</li>
+          </ul>
+        </div>
+      </aside>
+
+    </main>
+
+    <footer>
+      <p>Made with ❤️ • <a href="https://github.com/yashav181004" target="_blank">GitHub</a> • <a href="https://www.linkedin.com/in/yashav-kohli-808992252" target="_blank">LinkedIn</a></p>
+    </footer>
+  </div>
+
+  <!-- EmailJS SDK (for contact form) -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+  <script>
+    /* ============================
+       EMAILJS CONFIGURATION
+       ============================
+       1) Sign in to https://www.emailjs.com
+       2) Create an Email Service -> note SERVICE_ID (e.g. 'gmail')
+       3) Create an Email Template -> note TEMPLATE_ID and use variables: {{from_name}}, {{from_email}}, {{message}}
+       4) Account -> API Keys -> copy Public Key (YOUR_PUBLIC_KEY)
+       5) Replace the three placeholders below with your actual values
+    */
+
+    (function(){
+      // <-- REPLACE these values with your EmailJS credentials
+      const EMAILJS_PUBLIC_KEY = 'moKTsLKo_5Du8hRNq';
+      const EMAILJS_SERVICE_ID = 'service_ustl5v1';
+      const EMAILJS_TEMPLATE_ID = 'template_33komqc';
+
+      // Initialize EmailJS (must be called before sending)
+      if (EMAILJS_PUBLIC_KEY && EMAILJS_PUBLIC_KEY !== 'YOUR_EMAILJS_PUBLIC_KEY') {
+        emailjs.init(EMAILJS_PUBLIC_KEY);
+      }
+
+      const form = document.getElementById('contactForm');
+      const status = document.getElementById('status');
+      const sendBtn = document.getElementById('sendBtn');
+
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        status.textContent = 'Sending...';
+        sendBtn.disabled = true;
+
+        const templateParams = {
+          from_name: form.name.value.trim(),
+          from_email: form.email.value.trim(),
+          message: form.message.value.trim(),
+        };
+
+        // If placeholders not replaced, fallback to opening user's email client (mailto)
+        if (EMAILJS_PUBLIC_KEY === 'YOUR_EMAILJS_PUBLIC_KEY' || !EMAILJS_SERVICE_ID || !EMAILJS_TEMPLATE_ID) {
+          const mailto = `mailto:yashavkohli@gmail.com?subject=Portfolio%20Message%20from%20${encodeURIComponent(templateParams.from_name)}&body=${encodeURIComponent(templateParams.message + '\n\nFrom: ' + templateParams.from_email)}`;
+          window.location.href = mailto;
+          status.textContent = 'Opening your email client...';
+          sendBtn.disabled = false;
+          return;
+        }
+
+        // Send via EmailJS
+        emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, templateParams)
+          .then(function(response){
+            // success
+            status.textContent = 'Message sent — thank you!';
+            form.reset();
+            sendBtn.disabled = false;
+          }, function(error){
+            console.error('EmailJS error:', error);
+            status.textContent = 'Oops — sending failed. You can email me directly at yashavkohli@gmail.com';
+            sendBtn.disabled = false;
+          });
+      });
+    })();
+  </script>
+</body>
+</html>
